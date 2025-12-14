@@ -6,6 +6,25 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		52BC07CE2EEEBF6E00B6C289 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 52BC07CA2EEEBF6E00B6C289 /* Assets.xcassets */; };
+		52BC07D02EEEBF6E00B6C289 /* MyCalendarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC07CC2EEEBF6E00B6C289 /* MyCalendarApp.swift */; };
+		52BC07DA2EEEFC6000B6C289 /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC07D92EEEFC6000B6C289 /* AppCoordinator.swift */; };
+		52BC07DE2EEEFFC900B6C289 /* diagram_data.json in Resources */ = {isa = PBXBuildFile; fileRef = 52BC07DB2EEEFFC900B6C289 /* diagram_data.json */; };
+		52BC07E12EEEFFC900B6C289 /* diagram_data.json in Resources */ = {isa = PBXBuildFile; fileRef = 52BC07DB2EEEFFC900B6C289 /* diagram_data.json */; };
+		52BC07E52EEF005F00B6C289 /* WorkoutModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC07E42EEF005F00B6C289 /* WorkoutModel.swift */; };
+		52BC07E72EEF02A600B6C289 /* WorkoutDetailsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC07E62EEF02A600B6C289 /* WorkoutDetailsModel.swift */; };
+		52BC07E82EEF02A600B6C289 /* WorkoutDetailsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC07E62EEF02A600B6C289 /* WorkoutDetailsModel.swift */; };
+		52BC07F02EEF066400B6C289 /* DiagramDataModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC07EF2EEF066400B6C289 /* DiagramDataModel.swift */; };
+		52BC07F12EEF066400B6C289 /* DiagramDataModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC07EF2EEF066400B6C289 /* DiagramDataModel.swift */; };
+		52BC07F32EEF0E8300B6C289 /* MockResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC07F22EEF0E8300B6C289 /* MockResponse.swift */; };
+		52BC07F42EEF0E8300B6C289 /* MockResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC07F22EEF0E8300B6C289 /* MockResponse.swift */; };
+		52BC07F72EEF0F7400B6C289 /* metadata.json in Resources */ = {isa = PBXBuildFile; fileRef = 52BC07F62EEF0F7400B6C289 /* metadata.json */; };
+		52BC07F92EEF0F7400B6C289 /* metadata.json in Resources */ = {isa = PBXBuildFile; fileRef = 52BC07F62EEF0F7400B6C289 /* metadata.json */; };
+		52BC07FC2EEF0F8C00B6C289 /* list_workouts.json in Resources */ = {isa = PBXBuildFile; fileRef = 52BC07FB2EEF0F8C00B6C289 /* list_workouts.json */; };
+		52BC07FD2EEF0F8C00B6C289 /* list_workouts.json in Resources */ = {isa = PBXBuildFile; fileRef = 52BC07FB2EEF0F8C00B6C289 /* list_workouts.json */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		52BC07592EEE035900B6C289 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,14 +46,19 @@
 		52BC074B2EEE035800B6C289 /* MyCalendar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyCalendar.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		52BC07582EEE035900B6C289 /* MyCalendarTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyCalendarTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		52BC07622EEE035900B6C289 /* MyCalendarUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyCalendarUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		52BC07CA2EEEBF6E00B6C289 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		52BC07CC2EEEBF6E00B6C289 /* MyCalendarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyCalendarApp.swift; sourceTree = "<group>"; };
+		52BC07D92EEEFC6000B6C289 /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		52BC07DB2EEEFFC900B6C289 /* diagram_data.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = diagram_data.json; sourceTree = "<group>"; };
+		52BC07E42EEF005F00B6C289 /* WorkoutModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutModel.swift; sourceTree = "<group>"; };
+		52BC07E62EEF02A600B6C289 /* WorkoutDetailsModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutDetailsModel.swift; sourceTree = "<group>"; };
+		52BC07EF2EEF066400B6C289 /* DiagramDataModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagramDataModel.swift; sourceTree = "<group>"; };
+		52BC07F22EEF0E8300B6C289 /* MockResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockResponse.swift; sourceTree = "<group>"; };
+		52BC07F62EEF0F7400B6C289 /* metadata.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = metadata.json; sourceTree = "<group>"; };
+		52BC07FB2EEF0F8C00B6C289 /* list_workouts.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = list_workouts.json; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		52BC074D2EEE035800B6C289 /* MyCalendar */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = MyCalendar;
-			sourceTree = "<group>";
-		};
 		52BC075B2EEE035900B6C289 /* MyCalendarTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = MyCalendarTests;
@@ -75,7 +99,7 @@
 		52BC07422EEE035700B6C289 = {
 			isa = PBXGroup;
 			children = (
-				52BC074D2EEE035800B6C289 /* MyCalendar */,
+				52BC07CD2EEEBF6E00B6C289 /* MyCalendar */,
 				52BC075B2EEE035900B6C289 /* MyCalendarTests */,
 				52BC07652EEE035900B6C289 /* MyCalendarUITests */,
 				52BC074C2EEE035800B6C289 /* Products */,
@@ -92,6 +116,87 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		52BC07CD2EEEBF6E00B6C289 /* MyCalendar */ = {
+			isa = PBXGroup;
+			children = (
+				52BC07CC2EEEBF6E00B6C289 /* MyCalendarApp.swift */,
+				52BC07D82EEEBFCD00B6C289 /* MainApp */,
+				52BC07D52EEEBFA500B6C289 /* Coordinators */,
+				52BC07D72EEEBFC100B6C289 /* Utils */,
+				52BC07D62EEEBFB900B6C289 /* Services */,
+				52BC07D42EEEBF9C00B6C289 /* Resources */,
+				52BC07CA2EEEBF6E00B6C289 /* Assets.xcassets */,
+			);
+			path = MyCalendar;
+			sourceTree = "<group>";
+		};
+		52BC07D12EEEBF7200B6C289 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				52BC07E42EEF005F00B6C289 /* WorkoutModel.swift */,
+				52BC07E62EEF02A600B6C289 /* WorkoutDetailsModel.swift */,
+				52BC07EF2EEF066400B6C289 /* DiagramDataModel.swift */,
+				52BC07F22EEF0E8300B6C289 /* MockResponse.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		52BC07D22EEEBF8600B6C289 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		52BC07D32EEEBF8C00B6C289 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		52BC07D42EEEBF9C00B6C289 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				52BC07FB2EEF0F8C00B6C289 /* list_workouts.json */,
+				52BC07F62EEF0F7400B6C289 /* metadata.json */,
+				52BC07DB2EEEFFC900B6C289 /* diagram_data.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		52BC07D52EEEBFA500B6C289 /* Coordinators */ = {
+			isa = PBXGroup;
+			children = (
+				52BC07D92EEEFC6000B6C289 /* AppCoordinator.swift */,
+			);
+			path = Coordinators;
+			sourceTree = "<group>";
+		};
+		52BC07D62EEEBFB900B6C289 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		52BC07D72EEEBFC100B6C289 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		52BC07D82EEEBFCD00B6C289 /* MainApp */ = {
+			isa = PBXGroup;
+			children = (
+				52BC07D12EEEBF7200B6C289 /* Models */,
+				52BC07D22EEEBF8600B6C289 /* Views */,
+				52BC07D32EEEBF8C00B6C289 /* ViewModels */,
+			);
+			path = MainApp;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -106,9 +211,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				52BC074D2EEE035800B6C289 /* MyCalendar */,
 			);
 			name = MyCalendar;
 			packageProductDependencies = (
@@ -212,6 +314,10 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				52BC07E12EEEFFC900B6C289 /* diagram_data.json in Resources */,
+				52BC07F92EEF0F7400B6C289 /* metadata.json in Resources */,
+				52BC07CE2EEEBF6E00B6C289 /* Assets.xcassets in Resources */,
+				52BC07FD2EEF0F8C00B6C289 /* list_workouts.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -219,6 +325,9 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				52BC07FC2EEF0F8C00B6C289 /* list_workouts.json in Resources */,
+				52BC07DE2EEEFFC900B6C289 /* diagram_data.json in Resources */,
+				52BC07F72EEF0F7400B6C289 /* metadata.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -236,6 +345,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				52BC07F32EEF0E8300B6C289 /* MockResponse.swift in Sources */,
+				52BC07E72EEF02A600B6C289 /* WorkoutDetailsModel.swift in Sources */,
+				52BC07F02EEF066400B6C289 /* DiagramDataModel.swift in Sources */,
+				52BC07DA2EEEFC6000B6C289 /* AppCoordinator.swift in Sources */,
+				52BC07E52EEF005F00B6C289 /* WorkoutModel.swift in Sources */,
+				52BC07D02EEEBF6E00B6C289 /* MyCalendarApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -243,6 +358,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				52BC07E82EEF02A600B6C289 /* WorkoutDetailsModel.swift in Sources */,
+				52BC07F12EEF066400B6C289 /* DiagramDataModel.swift in Sources */,
+				52BC07F42EEF0E8300B6C289 /* MockResponse.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -405,6 +523,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -437,6 +556,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -462,7 +582,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = KW8PR34LWL;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jraydev.MyCalendarTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -484,7 +604,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = KW8PR34LWL;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jraydev.MyCalendarTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -505,6 +625,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = KW8PR34LWL;
 				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jraydev.MyCalendarUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -525,6 +646,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = KW8PR34LWL;
 				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jraydev.MyCalendarUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
