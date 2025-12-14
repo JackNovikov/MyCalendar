@@ -45,6 +45,10 @@
 		52BC081E2EEF29E100B6C289 /* WorkoutListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC081C2EEF29E100B6C289 /* WorkoutListView.swift */; };
 		52BC08202EEF2A8F00B6C289 /* WorkoutCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC081F2EEF2A8F00B6C289 /* WorkoutCardView.swift */; };
 		52BC08212EEF2A8F00B6C289 /* WorkoutCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC081F2EEF2A8F00B6C289 /* WorkoutCardView.swift */; };
+		52BC08232EEF4DBD00B6C289 /* WorkoutDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08222EEF4DBD00B6C289 /* WorkoutDetailsView.swift */; };
+		52BC08242EEF4DBD00B6C289 /* WorkoutDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08222EEF4DBD00B6C289 /* WorkoutDetailsView.swift */; };
+		52BC08262EEF4E9200B6C289 /* WorkoutDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08252EEF4E9200B6C289 /* WorkoutDetailViewModel.swift */; };
+		52BC08272EEF4E9200B6C289 /* WorkoutDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08252EEF4E9200B6C289 /* WorkoutDetailViewModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -89,6 +93,8 @@
 		52BC08192EEF1DF200B6C289 /* DayCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayCell.swift; sourceTree = "<group>"; };
 		52BC081C2EEF29E100B6C289 /* WorkoutListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutListView.swift; sourceTree = "<group>"; };
 		52BC081F2EEF2A8F00B6C289 /* WorkoutCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutCardView.swift; sourceTree = "<group>"; };
+		52BC08222EEF4DBD00B6C289 /* WorkoutDetailsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutDetailsView.swift; sourceTree = "<group>"; };
+		52BC08252EEF4E9200B6C289 /* WorkoutDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutDetailViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -182,6 +188,7 @@
 				52BC08192EEF1DF200B6C289 /* DayCell.swift */,
 				52BC081C2EEF29E100B6C289 /* WorkoutListView.swift */,
 				52BC081F2EEF2A8F00B6C289 /* WorkoutCardView.swift */,
+				52BC08222EEF4DBD00B6C289 /* WorkoutDetailsView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -190,6 +197,7 @@
 			isa = PBXGroup;
 			children = (
 				52BC08102EEF19A300B6C289 /* CalendarViewModel.swift */,
+				52BC08252EEF4E9200B6C289 /* WorkoutDetailViewModel.swift */,
 			);
 			path = ViewModels;
 			sourceTree = "<group>";
@@ -392,6 +400,8 @@
 				52BC08112EEF19A300B6C289 /* CalendarViewModel.swift in Sources */,
 				52BC07F32EEF0E8300B6C289 /* MockResponse.swift in Sources */,
 				52BC081D2EEF29E100B6C289 /* WorkoutListView.swift in Sources */,
+				52BC08232EEF4DBD00B6C289 /* WorkoutDetailsView.swift in Sources */,
+				52BC08262EEF4E9200B6C289 /* WorkoutDetailViewModel.swift in Sources */,
 				52BC07E72EEF02A600B6C289 /* WorkoutDetailsModel.swift in Sources */,
 				52BC07F02EEF066400B6C289 /* DiagramDataModel.swift in Sources */,
 				52BC08062EEF135900B6C289 /* APIEndpoint.swift in Sources */,
@@ -422,11 +432,13 @@
 				52BC08052EEF135900B6C289 /* APIEndpoint.swift in Sources */,
 				52BC08032EEF115900B6C289 /* MockNetworkClient.swift in Sources */,
 				52BC08122EEF19A300B6C289 /* CalendarViewModel.swift in Sources */,
+				52BC08272EEF4E9200B6C289 /* WorkoutDetailViewModel.swift in Sources */,
 				52BC07FF2EEF10FC00B6C289 /* NetworkClient.swift in Sources */,
 				52BC080F2EEF192800B6C289 /* CalendarView.swift in Sources */,
 				52BC081E2EEF29E100B6C289 /* WorkoutListView.swift in Sources */,
 				52BC07F12EEF066400B6C289 /* DiagramDataModel.swift in Sources */,
 				52BC07F42EEF0E8300B6C289 /* MockResponse.swift in Sources */,
+				52BC08242EEF4DBD00B6C289 /* WorkoutDetailsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

@@ -137,7 +137,8 @@ class CalendarViewModel: ObservableObject {
         error = nil
 
         do {
-            workouts = try await workoutService.fetchWorkouts(email: "test@gmail.com", lastDate: "2020-01-01")
+            workouts = try await workoutService.fetchWorkouts(email: "test@gmail.com",
+                                                              lastDate: "2020-01-01")
         } catch {
             self.error = error.localizedDescription
         }

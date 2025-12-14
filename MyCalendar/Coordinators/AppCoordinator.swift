@@ -60,8 +60,7 @@ class AppCoordinator: CoordinatorProtocol {
         case .calendar:
             CalendarView(viewModel: CalendarViewModel())
         case .workoutDetails(let workoutKey):
-//            WorkoutDetailsView(workoutKey: workoutKey)
-            Text("Details")
+            WorkoutDetailView(viewModel: WorkoutDetailViewModel(workoutKey: workoutKey))
         }
     }
     

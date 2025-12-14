@@ -32,6 +32,22 @@ struct WorkoutDetailsModel: Codable {
         Double(duration) ?? 0.0
     }
     
+    var startDate: Date? {
+        let formatter = DateFormatter()
+        formatter.locale = Locale(identifier: "ru_RU")
+        formatter.dateFormat = "yyy-MM-dd HH:mm:ss"
+        return formatter.date(from: workoutStartDate)
+    }
+    
+    var formattedDate: String {
+        guard let date = startDate else { return workoutStartDate }
+        let formatter = DateFormatter()
+        formatter.locale = Locale(identifier: "ru_RU")
+        formatter.dateStyle = .medium
+        formatter.timeStyle = .short
+        return formatter.string(from: date)
+    }
+    
     var formattedDistance: String {
         if distanceInMeters >= 1000 {
             return String(format: "%.1f км", distanceInMeters / 1000)
@@ -64,12 +80,6 @@ struct WorkoutDetailsModel: Codable {
             return String(format: "%.0f%%", humidity)
         }
         return avgHumidity
-    }
-    
-    var startDate: Date? {
-        let formatter = ISO8601DateFormatter()
-        formatter.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
-        return formatter.date(from: workoutStartDate)
     }
 
     var activityType: ActivityType {

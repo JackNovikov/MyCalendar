@@ -69,7 +69,7 @@ struct WorkoutListView: View {
                     VStack(spacing: 12) {
                         ForEach(workoutsForSelectedDate) { workout in
                             Button(action: {
-//                                coordinator.buildView(.workoutDetails(workoutKey: <#T##String#>))
+                                coordinator.navigateTo(.workoutDetails(workoutKey: workout.workoutKey))
                             }) {
                                 WorkoutCardView(workout: workout)
                             }
@@ -82,7 +82,7 @@ struct WorkoutListView: View {
             }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background(Color(UIColor.systemGray6).opacity(0.5))
+        .background(Color(.secondarySystemBackground))
     }
 
     @ViewBuilder
@@ -107,7 +107,7 @@ struct WorkoutListView: View {
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(.vertical, 8)
                 .padding(.horizontal, 12)
-                .background(Color(UIColor.systemBackground))
+                .background(Color(.systemBackground))
                 .cornerRadius(8)
             }
         }
