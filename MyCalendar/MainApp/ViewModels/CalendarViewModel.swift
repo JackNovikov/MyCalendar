@@ -28,14 +28,6 @@ class CalendarViewModel: ObservableObject {
     func selectDate(_ date: Date?) {
         selectedDate = date
     }
-
-    func toggleDateSelection(_ date: Date) {
-        if let currentSelected = selectedDate, calendar.isDate(currentSelected, inSameDayAs: date) {
-            selectedDate = nil
-        } else {
-            selectedDate = date
-        }
-    }
     
 
     // MARK: - Workout Methods
@@ -49,33 +41,6 @@ class CalendarViewModel: ObservableObject {
 
 
     // MARK: - Custom Grid Logic
-    
-    var daysInCurrentMonth: [Date?] {
-        let interval = calendar.dateInterval(of: .month, for: currentMonth)!
-        let firstDay = interval.start
-        let lastDay = interval.end
-
-        let firstWeekday = calendar.component(.weekday, from: firstDay)
-        let daysInMonth = calendar.component(.day, from: lastDay)
-
-        var days: [Date?] = []
-
-        // Calculate empty cells for days before the first day of the month
-        // Adjust for weeks starting on Monday (weekday 2 = Monday, 1 = Sunday)
-        let adjustedWeekday = (firstWeekday + 5) % 7 + 1 // Convert to Monday-first (1=Monday, 7=Sunday)
-        for _ in 1..<adjustedWeekday {
-            days.append(nil)
-        }
-
-        // Add all days of the month
-        for day in 1...daysInMonth {
-            if let date = calendar.date(bySetting: .day, value: day, of: currentMonth) {
-                days.append(date)
-            }
-        }
-
-        return days
-    }
 
     var monthYearString: String {
         let formatter = DateFormatter()
@@ -110,9 +75,12 @@ class CalendarViewModel: ObservableObject {
     // MARK: - CustomGridCalendarView calculations
     
     func dateForIndex(_ index: Int) -> Date? {
-        let components = calendar.dateComponents([.year, .month], from: currentMonth)
+        let components = calendar.dateComponents([.year, .month],
+                                                 from: currentMonth)
         guard let startOfMonth = calendar.date(from: components),
-              let startOfGrid = calendar.date(byAdding: .day, value: -startOfMonthWeekdayOffset(), to: startOfMonth) else {
+              let startOfGrid = calendar.date(byAdding: .day,
+                                              value: -startOfMonthWeekdayOffset(),
+                                              to: startOfMonth) else {
             return nil
         }
 
@@ -120,10 +88,12 @@ class CalendarViewModel: ObservableObject {
     }
 
     private func startOfMonthWeekdayOffset() -> Int {
-        let components = calendar.dateComponents([.year, .month], from: currentMonth)
+        let components = calendar.dateComponents([.year, .month],
+                                                 from: currentMonth)
         guard let startOfMonth = calendar.date(from: components) else { return 0 }
 
-        let weekday = calendar.component(.weekday, from: startOfMonth)
+        let weekday = calendar.component(.weekday,
+                                         from: startOfMonth)
         // Convert to Monday-first (1=Monday, 7=Sunday)
         let mondayFirstWeekday = (weekday + 5) % 7
         return mondayFirstWeekday
@@ -137,8 +107,8 @@ class CalendarViewModel: ObservableObject {
         error = nil
 
         do {
-            workouts = try await workoutService.fetchWorkouts(email: "test@gmail.com",
-                                                              lastDate: "2020-01-01")
+            workouts = try await workoutService.fetchWorkouts(email: Constants.email,
+                                                              lastDate: Constants.lastDate)
         } catch {
             self.error = error.localizedDescription
         }

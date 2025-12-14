@@ -37,6 +37,9 @@ class AppCoordinator: CoordinatorProtocol {
     @Published var path: NavigationPath = NavigationPath()
     @Published var presentedModal: ModalScreen?
     
+    private lazy var calendarViewModel: CalendarViewModel = {
+        CalendarViewModel()
+    }()
     
     // MARK: - push the View to NavigationStack
     
@@ -58,7 +61,7 @@ class AppCoordinator: CoordinatorProtocol {
     func buildView(_ screen: Screen) -> some View {
         switch screen {
         case .calendar:
-            CalendarView(viewModel: CalendarViewModel())
+            CalendarView(viewModel: calendarViewModel)
         case .workoutDetails(let workoutKey):
             WorkoutDetailView(viewModel: WorkoutDetailViewModel(workoutKey: workoutKey))
         }

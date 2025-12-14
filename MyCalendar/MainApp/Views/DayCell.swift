@@ -30,11 +30,6 @@ struct DayCell: View {
         !viewModel.workoutsForDate(date).isEmpty
     }
 
-    var isSelectedForWorkouts: Bool {
-        guard let selectedWorkoutDate = viewModel.selectedDate else { return false }
-        return calendar.isDate(date, inSameDayAs: selectedWorkoutDate)
-    }
-
     var body: some View {
         ZStack {
             Text(dayString)
@@ -66,7 +61,6 @@ struct DayCell: View {
         )
         .onTapGesture {
             if isCurrentMonth {
-                viewModel.toggleDateSelection(date)
                 viewModel.selectDate(date)
             }
         }

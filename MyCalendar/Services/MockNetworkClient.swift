@@ -42,20 +42,12 @@ class MockNetworkClient: NetworkClientProtocol {
         print("MockNetworkClient: Loading file \(filename).json")
 
         // Download data from JSON file
-        let fileManager = FileManager.default
-        var url: URL?
-        
-        let path = Bundle.main.bundlePath + "/\(filename).json"
-        if fileManager.fileExists(atPath: path) {
-            url = URL(fileURLWithPath: path)
-        }
-
-        guard let finalUrl = url else {
-            throw NetworkError.invalidURL
-        }
+        guard let url = Bundle.main.url(forResource: filename,
+                                             withExtension: ".json")
+        else { throw NetworkError.invalidURL }
 
         do {
-            let data = try Data(contentsOf: finalUrl)
+            let data = try Data(contentsOf: url)
             let decoded = try decoder.decode(T.self, from: data)
             print("MockNetworkClient: Successfully decoded \(filename).json")
             return decoded

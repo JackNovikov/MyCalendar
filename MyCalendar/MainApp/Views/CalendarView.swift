@@ -30,7 +30,9 @@ struct CalendarView: View {
             .frame(maxHeight: .infinity)
         }
         .task {
-            await viewModel.loadWorkouts()
+            if viewModel.workouts.isEmpty {
+                await viewModel.loadWorkouts()
+            }
         }
     }
 }

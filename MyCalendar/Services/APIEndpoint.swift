@@ -15,7 +15,7 @@ enum HTTPMethod: String {
 }
 
 protocol APIEndpoint {
-    var baseURL: URL { get }
+    var baseURL: URL? { get }
     var path: String { get }
     var method: HTTPMethod { get }
     var headers: [String: String]? { get }
@@ -25,6 +25,7 @@ protocol APIEndpoint {
 
 extension APIEndpoint {
     var url: URL? {
+        guard let baseURL = baseURL else { return nil }
         var components = URLComponents(url: baseURL.appendingPathComponent(path), resolvingAgainstBaseURL: false)
 
         if let queryParameters = queryParameters {

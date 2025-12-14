@@ -33,19 +33,12 @@ struct WorkoutDetailsModel: Codable {
     }
     
     var startDate: Date? {
-        let formatter = DateFormatter()
-        formatter.locale = Locale(identifier: "ru_RU")
-        formatter.dateFormat = "yyy-MM-dd HH:mm:ss"
-        return formatter.date(from: workoutStartDate)
+        return DateFormatter.ruTimestamp.date(from: workoutStartDate)
     }
     
     var formattedDate: String {
         guard let date = startDate else { return workoutStartDate }
-        let formatter = DateFormatter()
-        formatter.locale = Locale(identifier: "ru_RU")
-        formatter.dateStyle = .medium
-        formatter.timeStyle = .short
-        return formatter.string(from: date)
+        return DateFormatter.ruFormattedTimestamp.string(from: date)
     }
     
     var formattedDistance: String {

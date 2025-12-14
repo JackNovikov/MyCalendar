@@ -49,6 +49,10 @@
 		52BC08242EEF4DBD00B6C289 /* WorkoutDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08222EEF4DBD00B6C289 /* WorkoutDetailsView.swift */; };
 		52BC08262EEF4E9200B6C289 /* WorkoutDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08252EEF4E9200B6C289 /* WorkoutDetailViewModel.swift */; };
 		52BC08272EEF4E9200B6C289 /* WorkoutDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08252EEF4E9200B6C289 /* WorkoutDetailViewModel.swift */; };
+		52BC08292EEF5F0100B6C289 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08282EEF5F0100B6C289 /* Constants.swift */; };
+		52BC082A2EEF5F0100B6C289 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08282EEF5F0100B6C289 /* Constants.swift */; };
+		52BC082D2EEF641800B6C289 /* DateFormatter+Ext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC082C2EEF641800B6C289 /* DateFormatter+Ext.swift */; };
+		52BC082E2EEF641800B6C289 /* DateFormatter+Ext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC082C2EEF641800B6C289 /* DateFormatter+Ext.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -95,6 +99,8 @@
 		52BC081F2EEF2A8F00B6C289 /* WorkoutCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutCardView.swift; sourceTree = "<group>"; };
 		52BC08222EEF4DBD00B6C289 /* WorkoutDetailsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutDetailsView.swift; sourceTree = "<group>"; };
 		52BC08252EEF4E9200B6C289 /* WorkoutDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutDetailViewModel.swift; sourceTree = "<group>"; };
+		52BC08282EEF5F0100B6C289 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		52BC082C2EEF641800B6C289 /* DateFormatter+Ext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DateFormatter+Ext.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -163,6 +169,7 @@
 				52BC07D52EEEBFA500B6C289 /* Coordinators */,
 				52BC07D72EEEBFC100B6C289 /* Utils */,
 				52BC07D62EEEBFB900B6C289 /* Services */,
+				52BC082B2EEF63F100B6C289 /* Extensions */,
 				52BC07D42EEEBF9C00B6C289 /* Resources */,
 				52BC07CA2EEEBF6E00B6C289 /* Assets.xcassets */,
 			);
@@ -235,6 +242,7 @@
 		52BC07D72EEEBFC100B6C289 /* Utils */ = {
 			isa = PBXGroup;
 			children = (
+				52BC08282EEF5F0100B6C289 /* Constants.swift */,
 			);
 			path = Utils;
 			sourceTree = "<group>";
@@ -247,6 +255,14 @@
 				52BC07D32EEEBF8C00B6C289 /* ViewModels */,
 			);
 			path = MainApp;
+			sourceTree = "<group>";
+		};
+		52BC082B2EEF63F100B6C289 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				52BC082C2EEF641800B6C289 /* DateFormatter+Ext.swift */,
+			);
+			path = Extensions;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -412,7 +428,9 @@
 				52BC080E2EEF192800B6C289 /* CalendarView.swift in Sources */,
 				52BC08212EEF2A8F00B6C289 /* WorkoutCardView.swift in Sources */,
 				52BC08022EEF115900B6C289 /* MockNetworkClient.swift in Sources */,
+				52BC082A2EEF5F0100B6C289 /* Constants.swift in Sources */,
 				52BC07E52EEF005F00B6C289 /* WorkoutModel.swift in Sources */,
+				52BC082D2EEF641800B6C289 /* DateFormatter+Ext.swift in Sources */,
 				52BC08172EEF1C1000B6C289 /* WorkoutService.swift in Sources */,
 				52BC08092EEF13DC00B6C289 /* WorkoutEndpoint.swift in Sources */,
 				52BC07D02EEEBF6E00B6C289 /* MyCalendarApp.swift in Sources */,
@@ -427,6 +445,7 @@
 				52BC08082EEF13DC00B6C289 /* WorkoutEndpoint.swift in Sources */,
 				52BC08202EEF2A8F00B6C289 /* WorkoutCardView.swift in Sources */,
 				52BC07E82EEF02A600B6C289 /* WorkoutDetailsModel.swift in Sources */,
+				52BC082E2EEF641800B6C289 /* DateFormatter+Ext.swift in Sources */,
 				52BC08182EEF1C1000B6C289 /* WorkoutService.swift in Sources */,
 				52BC081B2EEF1DF200B6C289 /* DayCell.swift in Sources */,
 				52BC08052EEF135900B6C289 /* APIEndpoint.swift in Sources */,
@@ -439,6 +458,7 @@
 				52BC07F12EEF066400B6C289 /* DiagramDataModel.swift in Sources */,
 				52BC07F42EEF0E8300B6C289 /* MockResponse.swift in Sources */,
 				52BC08242EEF4DBD00B6C289 /* WorkoutDetailsView.swift in Sources */,
+				52BC08292EEF5F0100B6C289 /* Constants.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

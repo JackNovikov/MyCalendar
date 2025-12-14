@@ -30,19 +30,12 @@ struct DiagramDataPoint: Identifiable, Codable {
     var id: Int { timeNumeric }
     
     var timestamp: Date? {
-        let formatter = DateFormatter()
-        formatter.locale = Locale(identifier: "ru_RU")
-        formatter.dateFormat = "yyyy-MM-dd HH:mm:ss"
-        return formatter.date(from: currentTimestamp)
+        return DateFormatter.ruTimestamp.date(from: currentTimestamp)
     }
 
     var formattedTimestamp: String {
         guard let date = timestamp else { return currentTimestamp }
-        let formatter = DateFormatter()
-        formatter.locale = Locale(identifier: "ru_RU")
-        formatter.dateStyle = .none
-        formatter.timeStyle = .short
-        return formatter.string(from: date)
+        return DateFormatter.ruFormattedTimestamp.string(from: date)
     }
     
     var formattedSpeed: String {

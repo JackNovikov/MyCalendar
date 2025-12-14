@@ -37,6 +37,7 @@ struct WorkoutListView: View {
                         .foregroundColor(.orange)
                     Text("Ошибка загрузки")
                         .font(.headline)
+                        .foregroundColor(Color.primary)
                     Text(error)
                         .font(.subheadline)
                         .foregroundColor(.secondary)

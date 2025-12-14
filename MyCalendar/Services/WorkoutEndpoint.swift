@@ -12,8 +12,8 @@ enum WorkoutEndpoint: APIEndpoint {
     case workoutMetadata(workoutId: String, email: String)
     case diagramData(workoutId: String, email: String)
 
-    var baseURL: URL {
-        return URL(string: "https://api.my_calendar.com")!
+    var baseURL: URL? {
+        return URL(string: Constants.baseURL)
     }
 
     var path: String {

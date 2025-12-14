@@ -28,7 +28,7 @@ class WorkoutDetailViewModel: ObservableObject {
 
         do {
             details = try await workoutService.fetchWorkoutDetail(workoutId: workoutKey,
-                                                                  email: "test@gmail.com")
+                                                                  email: Constants.email)
         } catch {
             self.error = error.localizedDescription
         }
