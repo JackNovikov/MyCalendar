@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import SwiftUI
 
 struct WorkoutModel: Identifiable, Codable, Hashable {
     let workoutKey: String
@@ -16,6 +17,7 @@ struct WorkoutModel: Identifiable, Codable, Hashable {
     
     var startDate: Date? {
         let formatter = DateFormatter()
+        formatter.locale = Locale(identifier: "ru_RU")
         formatter.dateFormat = "yyy-MM-dd HH:mm:ss"
         return formatter.date(from: workoutStartDate)
     }
@@ -23,6 +25,7 @@ struct WorkoutModel: Identifiable, Codable, Hashable {
     var formattedDate: String {
         guard let date = startDate else { return workoutStartDate }
         let formatter = DateFormatter()
+        formatter.locale = Locale(identifier: "ru_RU")
         formatter.dateStyle = .medium
         formatter.timeStyle = .short
         return formatter.string(from: date)
@@ -33,7 +36,7 @@ struct WorkoutModel: Identifiable, Codable, Hashable {
     }
 }
 
-enum ActivityType: String, Codable {
+enum ActivityType: String, Codable, CaseIterable {
     case walkingRunning = "Walking/Running"
     case yoga = "Yoga"
     case water = "Water"
@@ -48,7 +51,7 @@ enum ActivityType: String, Codable {
         case .water: return "Вода"
         case .cycling: return "Велоспорт"
         case .strength: return "Силовая тренировка"
-        case .unknown: return "Тренировка"
+        case .unknown: return "Другая тренировка"
         }
     }
     
@@ -60,6 +63,23 @@ enum ActivityType: String, Codable {
         case .cycling: return "bicycle"
         case .strength: return "figure.strengthtraining.traditional"
         case .unknown: return "questionmark.circle"
+        }
+    }
+    
+    var color: Color {
+        switch self {
+        case .walkingRunning:
+            return .green
+        case .yoga:
+            return .purple
+        case .water:
+            return .blue
+        case .cycling:
+            return .orange
+        case .strength:
+            return .red
+        case .unknown:
+            return .gray
         }
     }
 }

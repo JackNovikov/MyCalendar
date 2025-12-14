@@ -11,7 +11,7 @@ struct CustomGridCalendarView: View {
     @ObservedObject var viewModel: CalendarViewModel
     
     private let calendar = Calendar.current
-    private let daysOfWeek = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+    private let daysOfWeek = ["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Вс"]
 
     var body: some View {
         VStack {

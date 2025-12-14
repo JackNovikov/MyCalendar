@@ -10,7 +10,7 @@ import SwiftUI
 struct CalendarView: View {
     @ObservedObject var viewModel: CalendarViewModel
     
-    @State var counter = 0
+    @State private var isInitialLoading = true
 
     var body: some View {
         VStack(spacing: 0) {
@@ -27,9 +27,24 @@ struct CalendarView: View {
                 .padding(.horizontal)
 
             // Workouts section (bottom half)
+            WorkoutListView(viewModel: viewModel, selectedDate: viewModel.selectedDate)
+                .frame(maxHeight: .infinity)
         }
-        .navigationTitle("Твои тренировки за месяц")
-        .navigationBarTitleDisplayMode(.inline)
+        .task {
+            await loadInitialData()
+        }
+    }
+    
+    private func loadInitialData() async {
+        isInitialLoading = true
+
+        await viewModel.loadWorkouts()
+
+        isInitialLoading = false
+        // Set initial selected date to today if no workouts are selected
+        if viewModel.selectedDate == nil {
+            viewModel.selectDate(Date())
+        }
     }
 }
 

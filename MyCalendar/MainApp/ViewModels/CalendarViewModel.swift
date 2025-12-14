@@ -14,7 +14,6 @@ class CalendarViewModel: ObservableObject {
     @Published var workouts: [WorkoutModel] = []
     @Published var isLoading: Bool = false
     @Published var error: String? = nil
-    @Published var selectedWorkoutDate: Date? = nil
 
     private let calendar = Calendar.current
     private let workoutService: WorkoutServiceProtocol
@@ -37,12 +36,10 @@ class CalendarViewModel: ObservableObject {
             selectedDate = date
         }
     }
-
-    func selectWorkoutDate(_ date: Date?) {
-        selectedWorkoutDate = date
-    }
+    
 
     // MARK: - Workout Methods
+    
     func workoutsForDate(_ date: Date) -> [WorkoutModel] {
         workouts.filter { workout in
             guard let workoutDate = workout.startDate else { return false }
@@ -82,15 +79,16 @@ class CalendarViewModel: ObservableObject {
 
     var monthYearString: String {
         let formatter = DateFormatter()
-        formatter.dateFormat = "MMMM yyyy"
-        return formatter.string(from: currentMonth)
+        formatter.locale = Locale(identifier: "ru_RU")
+        formatter.dateFormat = "LLLL yyyy"
+        return formatter.string(from: currentMonth).capitalized
     }
 
     var weekdaySymbols: [String] {
         let formatter = DateFormatter()
-        formatter.locale = Locale.current
+        formatter.locale = Locale(identifier: "ru_RU")
         guard let symbols = formatter.shortWeekdaySymbols else {
-            return ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+            return ["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Вс"]
         }
         // Rearrange to start with Monday
         return Array(symbols[1..<symbols.count] + [symbols[0]])

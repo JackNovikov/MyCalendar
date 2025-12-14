@@ -41,6 +41,10 @@
 		52BC08182EEF1C1000B6C289 /* WorkoutService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08162EEF1C1000B6C289 /* WorkoutService.swift */; };
 		52BC081A2EEF1DF200B6C289 /* DayCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08192EEF1DF200B6C289 /* DayCell.swift */; };
 		52BC081B2EEF1DF200B6C289 /* DayCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08192EEF1DF200B6C289 /* DayCell.swift */; };
+		52BC081D2EEF29E100B6C289 /* WorkoutListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC081C2EEF29E100B6C289 /* WorkoutListView.swift */; };
+		52BC081E2EEF29E100B6C289 /* WorkoutListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC081C2EEF29E100B6C289 /* WorkoutListView.swift */; };
+		52BC08202EEF2A8F00B6C289 /* WorkoutCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC081F2EEF2A8F00B6C289 /* WorkoutCardView.swift */; };
+		52BC08212EEF2A8F00B6C289 /* WorkoutCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC081F2EEF2A8F00B6C289 /* WorkoutCardView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -83,6 +87,8 @@
 		52BC08132EEF1AC500B6C289 /* CustomGridCalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomGridCalendarView.swift; sourceTree = "<group>"; };
 		52BC08162EEF1C1000B6C289 /* WorkoutService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutService.swift; sourceTree = "<group>"; };
 		52BC08192EEF1DF200B6C289 /* DayCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayCell.swift; sourceTree = "<group>"; };
+		52BC081C2EEF29E100B6C289 /* WorkoutListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutListView.swift; sourceTree = "<group>"; };
+		52BC081F2EEF2A8F00B6C289 /* WorkoutCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutCardView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -174,6 +180,8 @@
 				52BC080D2EEF192800B6C289 /* CalendarView.swift */,
 				52BC08132EEF1AC500B6C289 /* CustomGridCalendarView.swift */,
 				52BC08192EEF1DF200B6C289 /* DayCell.swift */,
+				52BC081C2EEF29E100B6C289 /* WorkoutListView.swift */,
+				52BC081F2EEF2A8F00B6C289 /* WorkoutCardView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -383,6 +391,7 @@
 			files = (
 				52BC08112EEF19A300B6C289 /* CalendarViewModel.swift in Sources */,
 				52BC07F32EEF0E8300B6C289 /* MockResponse.swift in Sources */,
+				52BC081D2EEF29E100B6C289 /* WorkoutListView.swift in Sources */,
 				52BC07E72EEF02A600B6C289 /* WorkoutDetailsModel.swift in Sources */,
 				52BC07F02EEF066400B6C289 /* DiagramDataModel.swift in Sources */,
 				52BC08062EEF135900B6C289 /* APIEndpoint.swift in Sources */,
@@ -391,6 +400,7 @@
 				52BC081A2EEF1DF200B6C289 /* DayCell.swift in Sources */,
 				52BC08002EEF10FC00B6C289 /* NetworkClient.swift in Sources */,
 				52BC080E2EEF192800B6C289 /* CalendarView.swift in Sources */,
+				52BC08212EEF2A8F00B6C289 /* WorkoutCardView.swift in Sources */,
 				52BC08022EEF115900B6C289 /* MockNetworkClient.swift in Sources */,
 				52BC07E52EEF005F00B6C289 /* WorkoutModel.swift in Sources */,
 				52BC08172EEF1C1000B6C289 /* WorkoutService.swift in Sources */,
@@ -405,6 +415,7 @@
 			files = (
 				52BC08142EEF1AC500B6C289 /* CustomGridCalendarView.swift in Sources */,
 				52BC08082EEF13DC00B6C289 /* WorkoutEndpoint.swift in Sources */,
+				52BC08202EEF2A8F00B6C289 /* WorkoutCardView.swift in Sources */,
 				52BC07E82EEF02A600B6C289 /* WorkoutDetailsModel.swift in Sources */,
 				52BC08182EEF1C1000B6C289 /* WorkoutService.swift in Sources */,
 				52BC081B2EEF1DF200B6C289 /* DayCell.swift in Sources */,
@@ -413,6 +424,7 @@
 				52BC08122EEF19A300B6C289 /* CalendarViewModel.swift in Sources */,
 				52BC07FF2EEF10FC00B6C289 /* NetworkClient.swift in Sources */,
 				52BC080F2EEF192800B6C289 /* CalendarView.swift in Sources */,
+				52BC081E2EEF29E100B6C289 /* WorkoutListView.swift in Sources */,
 				52BC07F12EEF066400B6C289 /* DiagramDataModel.swift in Sources */,
 				52BC07F42EEF0E8300B6C289 /* MockResponse.swift in Sources */,
 			);

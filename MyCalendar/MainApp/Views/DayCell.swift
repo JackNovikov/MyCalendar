@@ -31,7 +31,7 @@ struct DayCell: View {
     }
 
     var isSelectedForWorkouts: Bool {
-        guard let selectedWorkoutDate = viewModel.selectedWorkoutDate else { return false }
+        guard let selectedWorkoutDate = viewModel.selectedDate else { return false }
         return calendar.isDate(date, inSameDayAs: selectedWorkoutDate)
     }
 
@@ -44,10 +44,14 @@ struct DayCell: View {
 
             // Indicator for workouts
             if hasWorkouts && isCurrentMonth {
-                Circle()
-                    .fill(isSelectedForWorkouts ? Color.blue : Color.green.opacity(0.6))
-                    .frame(width: 4, height: 4)
-                    .offset(y: 12)
+                HStack(spacing: 2.0) {
+                    ForEach(viewModel.workoutsForDate(date)) { workout in
+                        Circle()
+                            .fill(workout.activityType.color)
+                            .frame(width: 4, height: 4)
+                            .offset(y: 12)
+                    }
+                }
             }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -63,7 +67,7 @@ struct DayCell: View {
         .onTapGesture {
             if isCurrentMonth {
                 viewModel.toggleDateSelection(date)
-                viewModel.selectWorkoutDate(date)
+                viewModel.selectDate(date)
             }
         }
     }

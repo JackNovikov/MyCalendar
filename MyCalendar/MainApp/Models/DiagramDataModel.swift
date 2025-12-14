@@ -31,6 +31,7 @@ struct DiagramDataPoint: Identifiable, Codable {
     
     var timestamp: Date? {
         let formatter = DateFormatter()
+        formatter.locale = Locale(identifier: "ru_RU")
         formatter.dateFormat = "yyyy-MM-dd HH:mm:ss"
         return formatter.date(from: currentTimestamp)
     }
@@ -38,6 +39,7 @@ struct DiagramDataPoint: Identifiable, Codable {
     var formattedTimestamp: String {
         guard let date = timestamp else { return currentTimestamp }
         let formatter = DateFormatter()
+        formatter.locale = Locale(identifier: "ru_RU")
         formatter.dateStyle = .none
         formatter.timeStyle = .short
         return formatter.string(from: date)
