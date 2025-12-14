@@ -57,6 +57,11 @@
 		52BC08372EEF69D600B6C289 /* DiagramView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08352EEF69D600B6C289 /* DiagramView.swift */; };
 		52BC08392EEF69FA00B6C289 /* DiagramViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08382EEF69FA00B6C289 /* DiagramViewModel.swift */; };
 		52BC083A2EEF69FA00B6C289 /* DiagramViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08382EEF69FA00B6C289 /* DiagramViewModel.swift */; };
+		52BC08512EEF6C3100B6C289 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 52BC08502EEF6C3100B6C289 /* README.md */; };
+		52BC08522EEF6C3100B6C289 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 52BC08502EEF6C3100B6C289 /* README.md */; };
+		52BC08532EEF6DD000B6C289 /* MyCalendarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC07CC2EEEBF6E00B6C289 /* MyCalendarApp.swift */; };
+		52BC08542EEF6DD600B6C289 /* WorkoutModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC07E42EEF005F00B6C289 /* WorkoutModel.swift */; };
+		52BC08552EEF6DE900B6C289 /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC07D92EEEFC6000B6C289 /* AppCoordinator.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -107,6 +112,7 @@
 		52BC082C2EEF641800B6C289 /* DateFormatter+Ext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DateFormatter+Ext.swift"; sourceTree = "<group>"; };
 		52BC08352EEF69D600B6C289 /* DiagramView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagramView.swift; sourceTree = "<group>"; };
 		52BC08382EEF69FA00B6C289 /* DiagramViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagramViewModel.swift; sourceTree = "<group>"; };
+		52BC08502EEF6C3100B6C289 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -150,6 +156,7 @@
 		52BC07422EEE035700B6C289 = {
 			isa = PBXGroup;
 			children = (
+				52BC08502EEF6C3100B6C289 /* README.md */,
 				52BC07CD2EEEBF6E00B6C289 /* MyCalendar */,
 				52BC075B2EEE035900B6C289 /* MyCalendarTests */,
 				52BC07652EEE035900B6C289 /* MyCalendarUITests */,
@@ -394,6 +401,7 @@
 				52BC07F92EEF0F7400B6C289 /* metadata.json in Resources */,
 				52BC07CE2EEEBF6E00B6C289 /* Assets.xcassets in Resources */,
 				52BC07FD2EEF0F8C00B6C289 /* list_workouts.json in Resources */,
+				52BC08522EEF6C3100B6C289 /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -403,6 +411,7 @@
 			files = (
 				52BC07FC2EEF0F8C00B6C289 /* list_workouts.json in Resources */,
 				52BC07DE2EEEFFC900B6C289 /* diagram_data.json in Resources */,
+				52BC08512EEF6C3100B6C289 /* README.md in Resources */,
 				52BC07F72EEF0F7400B6C289 /* metadata.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -452,7 +461,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				52BC08142EEF1AC500B6C289 /* CustomGridCalendarView.swift in Sources */,
+				52BC08542EEF6DD600B6C289 /* WorkoutModel.swift in Sources */,
 				52BC08082EEF13DC00B6C289 /* WorkoutEndpoint.swift in Sources */,
+				52BC08552EEF6DE900B6C289 /* AppCoordinator.swift in Sources */,
 				52BC08392EEF69FA00B6C289 /* DiagramViewModel.swift in Sources */,
 				52BC08202EEF2A8F00B6C289 /* WorkoutCardView.swift in Sources */,
 				52BC07E82EEF02A600B6C289 /* WorkoutDetailsModel.swift in Sources */,
@@ -470,6 +481,7 @@
 				52BC07F12EEF066400B6C289 /* DiagramDataModel.swift in Sources */,
 				52BC07F42EEF0E8300B6C289 /* MockResponse.swift in Sources */,
 				52BC08242EEF4DBD00B6C289 /* WorkoutDetailsView.swift in Sources */,
+				52BC08532EEF6DD000B6C289 /* MyCalendarApp.swift in Sources */,
 				52BC08292EEF5F0100B6C289 /* Constants.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -631,8 +643,8 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -664,8 +676,8 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",

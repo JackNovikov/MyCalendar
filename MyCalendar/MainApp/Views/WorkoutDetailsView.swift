@@ -172,7 +172,9 @@ struct WorkoutDetailView: View {
             }
         }
         .task {
-            await viewModel.loadWorkoutDetail()
+            if viewModel.details == nil {
+                await viewModel.loadWorkoutDetail()
+            }
         }
     }
 
