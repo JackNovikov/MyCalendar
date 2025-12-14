@@ -14,10 +14,13 @@ enum Screen: Hashable {
 }
 
 enum ModalScreen: Identifiable {
-    case workoutDiagram
+    case workoutDiagram(workoutKey: String)
     
     var id: String {
-        String(describing: self)
+        switch self {
+        case .workoutDiagram(let workoutKey):
+            return "workoutDiagram_\(workoutKey)"
+        }
     }
 }
 
@@ -37,9 +40,23 @@ class AppCoordinator: CoordinatorProtocol {
     @Published var path: NavigationPath = NavigationPath()
     @Published var presentedModal: ModalScreen?
     
+    // MARK: - Dependencies
+    
+    private let workoutService: WorkoutServiceProtocol
+    
+    // MARK: - ViewModels
+    
     private lazy var calendarViewModel: CalendarViewModel = {
-        CalendarViewModel()
+        CalendarViewModel(workoutService: workoutService)
     }()
+    
+    private var workoutDetailViewModels: [String: WorkoutDetailViewModel] = [:]
+    
+    // MARK: - Initialization
+    
+    init(workoutService: WorkoutServiceProtocol = WorkoutService()) {
+        self.workoutService = workoutService
+    }
     
     // MARK: - push the View to NavigationStack
     
@@ -63,8 +80,22 @@ class AppCoordinator: CoordinatorProtocol {
         case .calendar:
             CalendarView(viewModel: calendarViewModel)
         case .workoutDetails(let workoutKey):
-            WorkoutDetailView(viewModel: WorkoutDetailViewModel(workoutKey: workoutKey))
+            let viewModel = getOrCreateWorkoutDetailViewModel(workoutKey: workoutKey)
+            WorkoutDetailView(viewModel: viewModel)
         }
+    }
+    
+    // MARK: - ViewModel Management
+    
+    private func getOrCreateWorkoutDetailViewModel(workoutKey: String) -> WorkoutDetailViewModel {
+        if let existingViewModel = workoutDetailViewModels[workoutKey] {
+            return existingViewModel
+        }
+        
+        let newViewModel = WorkoutDetailViewModel(workoutKey: workoutKey, 
+                                                  workoutService: workoutService)
+        workoutDetailViewModels[workoutKey] = newViewModel
+        return newViewModel
     }
     
     
@@ -81,9 +112,9 @@ class AppCoordinator: CoordinatorProtocol {
     @ViewBuilder
     func showModal(_ modal: ModalScreen) -> some View {
         switch modal {
-        case .workoutDiagram:
-            // GraphView(workoutKey: workoutKey)
-            Text("Diagram")
+        case .workoutDiagram(let workoutKey):
+            DiagramView(viewModel: DiagramViewModel(workoutKey: workoutKey, 
+                                                    workoutService: workoutService))
         }
     }
 }

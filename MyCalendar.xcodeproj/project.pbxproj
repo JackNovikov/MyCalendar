@@ -53,6 +53,10 @@
 		52BC082A2EEF5F0100B6C289 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08282EEF5F0100B6C289 /* Constants.swift */; };
 		52BC082D2EEF641800B6C289 /* DateFormatter+Ext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC082C2EEF641800B6C289 /* DateFormatter+Ext.swift */; };
 		52BC082E2EEF641800B6C289 /* DateFormatter+Ext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC082C2EEF641800B6C289 /* DateFormatter+Ext.swift */; };
+		52BC08362EEF69D600B6C289 /* DiagramView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08352EEF69D600B6C289 /* DiagramView.swift */; };
+		52BC08372EEF69D600B6C289 /* DiagramView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08352EEF69D600B6C289 /* DiagramView.swift */; };
+		52BC08392EEF69FA00B6C289 /* DiagramViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08382EEF69FA00B6C289 /* DiagramViewModel.swift */; };
+		52BC083A2EEF69FA00B6C289 /* DiagramViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08382EEF69FA00B6C289 /* DiagramViewModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -101,6 +105,8 @@
 		52BC08252EEF4E9200B6C289 /* WorkoutDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutDetailViewModel.swift; sourceTree = "<group>"; };
 		52BC08282EEF5F0100B6C289 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
 		52BC082C2EEF641800B6C289 /* DateFormatter+Ext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DateFormatter+Ext.swift"; sourceTree = "<group>"; };
+		52BC08352EEF69D600B6C289 /* DiagramView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagramView.swift; sourceTree = "<group>"; };
+		52BC08382EEF69FA00B6C289 /* DiagramViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiagramViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -196,6 +202,7 @@
 				52BC081C2EEF29E100B6C289 /* WorkoutListView.swift */,
 				52BC081F2EEF2A8F00B6C289 /* WorkoutCardView.swift */,
 				52BC08222EEF4DBD00B6C289 /* WorkoutDetailsView.swift */,
+				52BC08352EEF69D600B6C289 /* DiagramView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -205,6 +212,7 @@
 			children = (
 				52BC08102EEF19A300B6C289 /* CalendarViewModel.swift */,
 				52BC08252EEF4E9200B6C289 /* WorkoutDetailViewModel.swift */,
+				52BC08382EEF69FA00B6C289 /* DiagramViewModel.swift */,
 			);
 			path = ViewModels;
 			sourceTree = "<group>";
@@ -424,11 +432,13 @@
 				52BC07DA2EEEFC6000B6C289 /* AppCoordinator.swift in Sources */,
 				52BC08152EEF1AC500B6C289 /* CustomGridCalendarView.swift in Sources */,
 				52BC081A2EEF1DF200B6C289 /* DayCell.swift in Sources */,
+				52BC08362EEF69D600B6C289 /* DiagramView.swift in Sources */,
 				52BC08002EEF10FC00B6C289 /* NetworkClient.swift in Sources */,
 				52BC080E2EEF192800B6C289 /* CalendarView.swift in Sources */,
 				52BC08212EEF2A8F00B6C289 /* WorkoutCardView.swift in Sources */,
 				52BC08022EEF115900B6C289 /* MockNetworkClient.swift in Sources */,
 				52BC082A2EEF5F0100B6C289 /* Constants.swift in Sources */,
+				52BC083A2EEF69FA00B6C289 /* DiagramViewModel.swift in Sources */,
 				52BC07E52EEF005F00B6C289 /* WorkoutModel.swift in Sources */,
 				52BC082D2EEF641800B6C289 /* DateFormatter+Ext.swift in Sources */,
 				52BC08172EEF1C1000B6C289 /* WorkoutService.swift in Sources */,
@@ -443,6 +453,7 @@
 			files = (
 				52BC08142EEF1AC500B6C289 /* CustomGridCalendarView.swift in Sources */,
 				52BC08082EEF13DC00B6C289 /* WorkoutEndpoint.swift in Sources */,
+				52BC08392EEF69FA00B6C289 /* DiagramViewModel.swift in Sources */,
 				52BC08202EEF2A8F00B6C289 /* WorkoutCardView.swift in Sources */,
 				52BC07E82EEF02A600B6C289 /* WorkoutDetailsModel.swift in Sources */,
 				52BC082E2EEF641800B6C289 /* DateFormatter+Ext.swift in Sources */,
@@ -450,6 +461,7 @@
 				52BC081B2EEF1DF200B6C289 /* DayCell.swift in Sources */,
 				52BC08052EEF135900B6C289 /* APIEndpoint.swift in Sources */,
 				52BC08032EEF115900B6C289 /* MockNetworkClient.swift in Sources */,
+				52BC08372EEF69D600B6C289 /* DiagramView.swift in Sources */,
 				52BC08122EEF19A300B6C289 /* CalendarViewModel.swift in Sources */,
 				52BC08272EEF4E9200B6C289 /* WorkoutDetailViewModel.swift in Sources */,
 				52BC07FF2EEF10FC00B6C289 /* NetworkClient.swift in Sources */,

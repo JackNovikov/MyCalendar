@@ -9,6 +9,7 @@ import SwiftUI
 
 struct WorkoutDetailView: View {
     @ObservedObject var viewModel: WorkoutDetailViewModel
+    @EnvironmentObject var coordinator: AppCoordinator
 
     var body: some View {
         ZStack {
@@ -88,6 +89,28 @@ struct WorkoutDetailView: View {
                             .cornerRadius(12)
                             .shadow(color: Color.black.opacity(0.05), radius: 4, x: 0, y: 2)
                         }
+
+                        // Graph button
+                        Button(action: {
+                            coordinator.present(.workoutDiagram(workoutKey: viewModel.workoutKey))
+                        }) {
+                            HStack {
+                                Image(systemName: "chart.line.uptrend.xyaxis")
+                                    .font(.title3)
+                                Text("Показать график")
+                                    .font(.headline)
+                                Spacer()
+                                Image(systemName: "chevron.right")
+                                    .font(.caption)
+                                    .foregroundColor(.secondary)
+                            }
+                            .foregroundColor(.primary)
+                            .padding()
+                            .background(Color(.systemBackground))
+                            .cornerRadius(12)
+                            .shadow(color: Color.black.opacity(0.05), radius: 4, x: 0, y: 2)
+                        }
+                        .buttonStyle(PlainButtonStyle())
 
                         // Additional info
                         VStack(alignment: .leading, spacing: 12) {
