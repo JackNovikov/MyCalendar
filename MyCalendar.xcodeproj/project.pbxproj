@@ -23,6 +23,24 @@
 		52BC07F92EEF0F7400B6C289 /* metadata.json in Resources */ = {isa = PBXBuildFile; fileRef = 52BC07F62EEF0F7400B6C289 /* metadata.json */; };
 		52BC07FC2EEF0F8C00B6C289 /* list_workouts.json in Resources */ = {isa = PBXBuildFile; fileRef = 52BC07FB2EEF0F8C00B6C289 /* list_workouts.json */; };
 		52BC07FD2EEF0F8C00B6C289 /* list_workouts.json in Resources */ = {isa = PBXBuildFile; fileRef = 52BC07FB2EEF0F8C00B6C289 /* list_workouts.json */; };
+		52BC07FF2EEF10FC00B6C289 /* NetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC07FE2EEF10FC00B6C289 /* NetworkClient.swift */; };
+		52BC08002EEF10FC00B6C289 /* NetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC07FE2EEF10FC00B6C289 /* NetworkClient.swift */; };
+		52BC08022EEF115900B6C289 /* MockNetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08012EEF115900B6C289 /* MockNetworkClient.swift */; };
+		52BC08032EEF115900B6C289 /* MockNetworkClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08012EEF115900B6C289 /* MockNetworkClient.swift */; };
+		52BC08052EEF135900B6C289 /* APIEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08042EEF135900B6C289 /* APIEndpoint.swift */; };
+		52BC08062EEF135900B6C289 /* APIEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08042EEF135900B6C289 /* APIEndpoint.swift */; };
+		52BC08082EEF13DC00B6C289 /* WorkoutEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08072EEF13DC00B6C289 /* WorkoutEndpoint.swift */; };
+		52BC08092EEF13DC00B6C289 /* WorkoutEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08072EEF13DC00B6C289 /* WorkoutEndpoint.swift */; };
+		52BC080E2EEF192800B6C289 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC080D2EEF192800B6C289 /* CalendarView.swift */; };
+		52BC080F2EEF192800B6C289 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC080D2EEF192800B6C289 /* CalendarView.swift */; };
+		52BC08112EEF19A300B6C289 /* CalendarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08102EEF19A300B6C289 /* CalendarViewModel.swift */; };
+		52BC08122EEF19A300B6C289 /* CalendarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08102EEF19A300B6C289 /* CalendarViewModel.swift */; };
+		52BC08142EEF1AC500B6C289 /* CustomGridCalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08132EEF1AC500B6C289 /* CustomGridCalendarView.swift */; };
+		52BC08152EEF1AC500B6C289 /* CustomGridCalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08132EEF1AC500B6C289 /* CustomGridCalendarView.swift */; };
+		52BC08172EEF1C1000B6C289 /* WorkoutService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08162EEF1C1000B6C289 /* WorkoutService.swift */; };
+		52BC08182EEF1C1000B6C289 /* WorkoutService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08162EEF1C1000B6C289 /* WorkoutService.swift */; };
+		52BC081A2EEF1DF200B6C289 /* DayCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08192EEF1DF200B6C289 /* DayCell.swift */; };
+		52BC081B2EEF1DF200B6C289 /* DayCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52BC08192EEF1DF200B6C289 /* DayCell.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -56,6 +74,15 @@
 		52BC07F22EEF0E8300B6C289 /* MockResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockResponse.swift; sourceTree = "<group>"; };
 		52BC07F62EEF0F7400B6C289 /* metadata.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = metadata.json; sourceTree = "<group>"; };
 		52BC07FB2EEF0F8C00B6C289 /* list_workouts.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = list_workouts.json; sourceTree = "<group>"; };
+		52BC07FE2EEF10FC00B6C289 /* NetworkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkClient.swift; sourceTree = "<group>"; };
+		52BC08012EEF115900B6C289 /* MockNetworkClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockNetworkClient.swift; sourceTree = "<group>"; };
+		52BC08042EEF135900B6C289 /* APIEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIEndpoint.swift; sourceTree = "<group>"; };
+		52BC08072EEF13DC00B6C289 /* WorkoutEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutEndpoint.swift; sourceTree = "<group>"; };
+		52BC080D2EEF192800B6C289 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		52BC08102EEF19A300B6C289 /* CalendarViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarViewModel.swift; sourceTree = "<group>"; };
+		52BC08132EEF1AC500B6C289 /* CustomGridCalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomGridCalendarView.swift; sourceTree = "<group>"; };
+		52BC08162EEF1C1000B6C289 /* WorkoutService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutService.swift; sourceTree = "<group>"; };
+		52BC08192EEF1DF200B6C289 /* DayCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayCell.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -144,6 +171,9 @@
 		52BC07D22EEEBF8600B6C289 /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				52BC080D2EEF192800B6C289 /* CalendarView.swift */,
+				52BC08132EEF1AC500B6C289 /* CustomGridCalendarView.swift */,
+				52BC08192EEF1DF200B6C289 /* DayCell.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -151,6 +181,7 @@
 		52BC07D32EEEBF8C00B6C289 /* ViewModels */ = {
 			isa = PBXGroup;
 			children = (
+				52BC08102EEF19A300B6C289 /* CalendarViewModel.swift */,
 			);
 			path = ViewModels;
 			sourceTree = "<group>";
@@ -176,6 +207,11 @@
 		52BC07D62EEEBFB900B6C289 /* Services */ = {
 			isa = PBXGroup;
 			children = (
+				52BC08042EEF135900B6C289 /* APIEndpoint.swift */,
+				52BC08072EEF13DC00B6C289 /* WorkoutEndpoint.swift */,
+				52BC07FE2EEF10FC00B6C289 /* NetworkClient.swift */,
+				52BC08012EEF115900B6C289 /* MockNetworkClient.swift */,
+				52BC08162EEF1C1000B6C289 /* WorkoutService.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -345,11 +381,20 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				52BC08112EEF19A300B6C289 /* CalendarViewModel.swift in Sources */,
 				52BC07F32EEF0E8300B6C289 /* MockResponse.swift in Sources */,
 				52BC07E72EEF02A600B6C289 /* WorkoutDetailsModel.swift in Sources */,
 				52BC07F02EEF066400B6C289 /* DiagramDataModel.swift in Sources */,
+				52BC08062EEF135900B6C289 /* APIEndpoint.swift in Sources */,
 				52BC07DA2EEEFC6000B6C289 /* AppCoordinator.swift in Sources */,
+				52BC08152EEF1AC500B6C289 /* CustomGridCalendarView.swift in Sources */,
+				52BC081A2EEF1DF200B6C289 /* DayCell.swift in Sources */,
+				52BC08002EEF10FC00B6C289 /* NetworkClient.swift in Sources */,
+				52BC080E2EEF192800B6C289 /* CalendarView.swift in Sources */,
+				52BC08022EEF115900B6C289 /* MockNetworkClient.swift in Sources */,
 				52BC07E52EEF005F00B6C289 /* WorkoutModel.swift in Sources */,
+				52BC08172EEF1C1000B6C289 /* WorkoutService.swift in Sources */,
+				52BC08092EEF13DC00B6C289 /* WorkoutEndpoint.swift in Sources */,
 				52BC07D02EEEBF6E00B6C289 /* MyCalendarApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -358,7 +403,16 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				52BC08142EEF1AC500B6C289 /* CustomGridCalendarView.swift in Sources */,
+				52BC08082EEF13DC00B6C289 /* WorkoutEndpoint.swift in Sources */,
 				52BC07E82EEF02A600B6C289 /* WorkoutDetailsModel.swift in Sources */,
+				52BC08182EEF1C1000B6C289 /* WorkoutService.swift in Sources */,
+				52BC081B2EEF1DF200B6C289 /* DayCell.swift in Sources */,
+				52BC08052EEF135900B6C289 /* APIEndpoint.swift in Sources */,
+				52BC08032EEF115900B6C289 /* MockNetworkClient.swift in Sources */,
+				52BC08122EEF19A300B6C289 /* CalendarViewModel.swift in Sources */,
+				52BC07FF2EEF10FC00B6C289 /* NetworkClient.swift in Sources */,
+				52BC080F2EEF192800B6C289 /* CalendarView.swift in Sources */,
 				52BC07F12EEF066400B6C289 /* DiagramDataModel.swift in Sources */,
 				52BC07F42EEF0E8300B6C289 /* MockResponse.swift in Sources */,
 			);

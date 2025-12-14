@@ -38,7 +38,7 @@ class AppCoordinator: CoordinatorProtocol {
     @Published var presentedModal: ModalScreen?
     
     
-    // MARK: push the View to NavigationStack
+    // MARK: - push the View to NavigationStack
     
     func navigateTo(_ screen: Screen) {
         path.append(screen)
@@ -58,8 +58,7 @@ class AppCoordinator: CoordinatorProtocol {
     func buildView(_ screen: Screen) -> some View {
         switch screen {
         case .calendar:
-//            CalendarView()
-            Text("Calendar")
+            CalendarView(viewModel: CalendarViewModel())
         case .workoutDetails(let workoutKey):
 //            WorkoutDetailsView(workoutKey: workoutKey)
             Text("Details")
@@ -67,7 +66,7 @@ class AppCoordinator: CoordinatorProtocol {
     }
     
     
-    // MARK: present the View modally
+    // MARK: - present the View modally
     
     func present(_ modal: ModalScreen) {
         presentedModal = modal
